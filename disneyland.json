@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "resortId": "disneyland",
   "attractions": {
     "rise of the resistance": {
@@ -540,5 +540,22 @@
       "description": "High-energy interactive live stage show featuring Mickey, Minnie, Goofy, Daisy, and Pluto.",
       "typicalTimes": ["10:15 AM", "11:15 AM", "12:15 PM", "2:15 PM", "3:15 PM", "4:15 PM"]
     }
-  }
+  },
+  "restrooms": [
+    { "id": "dl_main_street_entry", "name": "City Hall & Main Street Entry", "park": "DISNEYLAND_PARK", "landName": "Main Street, U.S.A.", "landmarkNote": "Left side near City Hall & Fire Station", "latitude": 33.8104, "longitude": -117.9195, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dl_baby_care", "name": "Main Street Baby Care & First Aid", "park": "DISNEYLAND_PARK", "landName": "Main Street, U.S.A.", "landmarkNote": "Next to Plaza Inn at the end of Main Street", "latitude": 33.8122, "longitude": -117.9182, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "dl_adventureland", "name": "Adventureland / New Orleans Square", "park": "DISNEYLAND_PARK", "landName": "New Orleans Square", "landmarkNote": "Near Mint Julep Bar & New Orleans Square Train Station", "latitude": 33.8116, "longitude": -117.9214, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dl_bayou_country", "name": "Bayou Country (Hungry Bear)", "park": "DISNEYLAND_PARK", "landName": "Bayou Country", "landmarkNote": "Lower level of Hungry Bear Barbecue Jamboree near Tiana's Bayou Adventure", "latitude": 33.8129, "longitude": -117.9225, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dl_galaxys_edge", "name": "Black Spire Outpost", "park": "DISNEYLAND_PARK", "landName": "Star Wars: Galaxy's Edge", "landmarkNote": "Near Ronto Roasters & Millennium Falcon: Smugglers Run", "latitude": 33.8147, "longitude": -117.9219, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dl_fantasyland", "name": "Fantasyland (Alice in Wonderland)", "park": "DISNEYLAND_PARK", "landName": "Fantasyland", "landmarkNote": "Next to Alice in Wonderland & Matterhorn Bobsleds", "latitude": 33.8132, "longitude": -117.9182, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dl_toontown", "name": "Mickey's Toontown", "park": "DISNEYLAND_PARK", "landName": "Mickey's Toontown", "landmarkNote": "Left side near Roger Rabbit's Car Toon Spin & CenTOONial Park", "latitude": 33.8152, "longitude": -117.9186, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dl_tomorrowland", "name": "Tomorrowland (Autopia)", "park": "DISNEYLAND_PARK", "landName": "Tomorrowland", "landmarkNote": "Near Autopia entrance & Alien Pizza Planet", "latitude": 33.8125, "longitude": -117.9168, "hasFamilyRestroom": true, "hasBabyCare": false },
+
+    { "id": "dca_buena_vista", "name": "Buena Vista Street, First Aid & Baby Care", "park": "CALIFORNIA_ADVENTURE", "landName": "Buena Vista Street", "landmarkNote": "Next to Chamber of Commerce & Ghirardelli / Pacific Wharf path", "latitude": 33.8065, "longitude": -117.9196, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "dca_hollywood_land", "name": "Hollywood Land", "park": "CALIFORNIA_ADVENTURE", "landName": "Hollywood Land", "landmarkNote": "Near Award Wieners & Monsters, Inc.", "latitude": 33.8080, "longitude": -117.9177, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dca_avengers", "name": "Avengers Campus", "park": "CALIFORNIA_ADVENTURE", "landName": "Avengers Campus", "landmarkNote": "Near Pym Test Kitchen & Guardians of the Galaxy – Mission: BREAKOUT!", "latitude": 33.8067, "longitude": -117.9178, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dca_cars_land", "name": "Cars Land (Flo's V8 Cafe)", "park": "CALIFORNIA_ADVENTURE", "landName": "Cars Land", "landmarkNote": "Behind Flo's V8 Cafe near Radiator Springs Racers", "latitude": 33.8054, "longitude": -117.9182, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dca_pixar_pier", "name": "Pixar Pier", "park": "CALIFORNIA_ADVENTURE", "landName": "Pixar Pier", "landmarkNote": "Beside Toy Story Midway Mania! & Incredicoaster", "latitude": 33.8044, "longitude": -117.9212, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "dca_grizzly_peak", "name": "Grizzly Peak (Smokejumpers)", "park": "CALIFORNIA_ADVENTURE", "landName": "Grizzly Peak", "landmarkNote": "Next to Smokejumpers Grill & Soarin' Around the World", "latitude": 33.8077, "longitude": -117.9206, "hasFamilyRestroom": true, "hasBabyCare": false }
+  ]
 }
