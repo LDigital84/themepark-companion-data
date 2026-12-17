@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "resortId": "universal_hollywood",
   "attractions": {
     "hollywood drift": {
@@ -188,5 +188,12 @@
       "description": "Intimate interactive wandkeeper ceremony where a wand chooses a wizard from the audience.",
       "typicalTimes": ["Continuous Every 10m"]
     }
-  }
+  },
+  "restrooms": [
+    { "id": "ush_front_gate", "name": "Universal Boulevard & First Aid", "park": "UNIVERSAL_HOLLYWOOD", "landName": "Upper Lot", "landmarkNote": "Inside the main entrance near Guest Relations & First Aid", "latitude": 34.1376, "longitude": -118.3534, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "ush_upper_plaza", "name": "Universal Plaza", "park": "UNIVERSAL_HOLLYWOOD", "landName": "Upper Lot", "landmarkNote": "Between Universal Plaza & The Wizarding World of Harry Potter", "latitude": 34.1382, "longitude": -118.3538, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ush_hogsmeade", "name": "Hogsmeade Village", "park": "UNIVERSAL_HOLLYWOOD", "landName": "Wizarding World", "landmarkNote": "Next to Three Broomsticks (listen for Moaning Myrtle!)", "latitude": 34.1385, "longitude": -118.3526, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ush_springfield", "name": "Springfield / Studio Tour", "park": "UNIVERSAL_HOLLYWOOD", "landName": "Upper Lot", "landmarkNote": "Near Krusty Burger & Studio Tour escalator", "latitude": 34.1392, "longitude": -118.3547, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ush_lower_lot", "name": "Lower Lot / Super Nintendo World", "park": "UNIVERSAL_HOLLYWOOD", "landName": "Lower Lot", "landmarkNote": "Between Jurassic World – The Ride, Transformers & Super Nintendo World", "latitude": 34.1404, "longitude": -118.3565, "hasFamilyRestroom": true, "hasBabyCare": true }
+  ]
 }
