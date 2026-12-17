@@ -1,19 +1,19 @@
 {
   "resorts": {
     "universal_orlando": {
-      "version": 2,
+      "version": 3,
       "file": "universal_orlando.json"
     },
     "walt_disney_world": {
-      "version": 2,
+      "version": 3,
       "file": "walt_disney_world.json"
     },
     "disneyland": {
-      "version": 2,
+      "version": 3,
       "file": "disneyland.json"
     },
     "universal_hollywood": {
-      "version": 2,
+      "version": 3,
       "file": "universal_hollywood.json"
     }
   }
