@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "resortId": "universal_orlando",
   "attractions": {
     "battle at the ministry": {
@@ -628,5 +628,32 @@
       "description": "Nighttime lagoon spectacular featuring fountains, 4K water projection mapping, lasers, pyrotechnics, and 600+ drones.",
       "typicalTimes": ["8:00 PM", "9:00 PM"]
     }
-  }
+  },
+  "restrooms": [
+    { "id": "epic_chronos_entry", "name": "Chronos Entrance & First Aid", "park": "EPIC_UNIVERSE", "landName": "Celestial Park", "landmarkNote": "Just inside the Chronos portal near Guest Services & First Aid", "latitude": 28.4388, "longitude": -81.4488, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "epic_celestial_central", "name": "Celestial Park Gardens", "park": "EPIC_UNIVERSE", "landName": "Celestial Park", "landmarkNote": "Along the central promenade between Constellation Carousel & Atlantic", "latitude": 28.4407, "longitude": -81.4482, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "epic_nintendo", "name": "Super Nintendo World", "park": "EPIC_UNIVERSE", "landName": "Super Nintendo World", "landmarkNote": "Near Toadstool Cafe & Mario Kart: Bowser's Challenge", "latitude": 28.4404, "longitude": -81.4511, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "epic_dark_universe", "name": "Darkmoor Village", "park": "EPIC_UNIVERSE", "landName": "Dark Universe", "landmarkNote": "Near Das Stakehaus & Curse of the Werewolf", "latitude": 28.4426, "longitude": -81.4501, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "epic_ministry", "name": "Place Cachée Restrooms", "park": "EPIC_UNIVERSE", "landName": "Ministry of Magic", "landmarkNote": "Off the main Parisian street near Café L'air De La Sirène", "latitude": 28.4431, "longitude": -81.4469, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "epic_berk", "name": "Isle of Berk Plaza", "park": "EPIC_UNIVERSE", "landName": "Isle of Berk", "landmarkNote": "Near Mead Hall & Hiccup's Wing Gliders", "latitude": 28.4402, "longitude": -81.4455, "hasFamilyRestroom": true, "hasBabyCare": false },
+
+    { "id": "ioa_port_entry", "name": "Port of Entry & First Aid", "park": "ISLANDS_OF_ADVENTURE", "landName": "Port of Entry", "landmarkNote": "Right side after turnstiles near Guest Services & Stroller Rental", "latitude": 28.4713, "longitude": -81.4714, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "ioa_marvel", "name": "Marvel Super Hero Island", "park": "ISLANDS_OF_ADVENTURE", "landName": "Marvel Super Hero Island", "landmarkNote": "Tucked behind Cafe 4 near The Amazing Adventures of Spider-Man", "latitude": 28.4706, "longitude": -81.4728, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ioa_toon_lagoon", "name": "Toon Lagoon", "park": "ISLANDS_OF_ADVENTURE", "landName": "Toon Lagoon", "landmarkNote": "Across from Comic Strip Cafe near Popeye & Bluto's Bilge-Rat Barges", "latitude": 28.4694, "longitude": -81.4733, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ioa_jurassic", "name": "Jurassic Park Discovery Center", "park": "ISLANDS_OF_ADVENTURE", "landName": "Jurassic Park", "landmarkNote": "Lower level of Discovery Center & near VelociCoaster bridge", "latitude": 28.4703, "longitude": -81.4701, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ioa_hogsmeade", "name": "Hogsmeade Village", "park": "ISLANDS_OF_ADVENTURE", "landName": "Hogsmeade", "landmarkNote": "Public Conveniences next to Three Broomsticks (listen for Moaning Myrtle!)", "latitude": 28.4727, "longitude": -81.4730, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "ioa_lost_continent", "name": "Lost Continent & First Aid", "park": "ISLANDS_OF_ADVENTURE", "landName": "The Lost Continent", "landmarkNote": "Across from Mythos Restaurant near Health Services", "latitude": 28.4723, "longitude": -81.4704, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "ioa_seuss", "name": "Seuss Landing", "park": "ISLANDS_OF_ADVENTURE", "landName": "Seuss Landing", "landmarkNote": "Beside Green Eggs and Ham Cafe & Circus McGurkus", "latitude": 28.4722, "longitude": -81.4694, "hasFamilyRestroom": true, "hasBabyCare": false },
+
+    { "id": "usf_front_gate", "name": "Front Gate & First Aid", "park": "UNIVERSAL_STUDIOS", "landName": "Production Central", "landmarkNote": "Near Guest Services & Universal Studios Store right inside the arch", "latitude": 28.4748, "longitude": -81.4666, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "usf_new_york", "name": "New York / Revenge of the Mummy", "park": "UNIVERSAL_STUDIOS", "landName": "New York", "landmarkNote": "Near Finnegan's Bar & Grill and Race Through New York", "latitude": 28.4762, "longitude": -81.4690, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "usf_san_francisco", "name": "San Francisco Waterfront", "park": "UNIVERSAL_STUDIOS", "landName": "San Francisco", "landmarkNote": "Between Richter's Burger Co. and Fast & Furious – Supercharged", "latitude": 28.4773, "longitude": -81.4700, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "usf_diagon_alley", "name": "Diagon Alley / London", "park": "UNIVERSAL_STUDIOS", "landName": "Diagon Alley", "landmarkNote": "Next to Leaky Cauldron inside Diagon Alley & near King's Cross", "latitude": 28.4793, "longitude": -81.4696, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "usf_springfield", "name": "Springfield / World Expo", "park": "UNIVERSAL_STUDIOS", "landName": "Springfield", "landmarkNote": "Between Men in Black Alien Attack and Fast Food Blvd", "latitude": 28.4797, "longitude": -81.4673, "hasFamilyRestroom": true, "hasBabyCare": false },
+    { "id": "usf_dreamworks", "name": "DreamWorks Land", "park": "UNIVERSAL_STUDIOS", "landName": "DreamWorks Land", "landmarkNote": "Near E.T. Adventure & Shrek's Swamp", "latitude": 28.4777, "longitude": -81.4660, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "usf_hollywood", "name": "Hollywood Boulevard", "park": "UNIVERSAL_STUDIOS", "landName": "Hollywood", "landmarkNote": "Behind Mel's Drive-In & near Bourne Stuntacular", "latitude": 28.4763, "longitude": -81.4665, "hasFamilyRestroom": true, "hasBabyCare": false },
+
+    { "id": "vb_wave_village", "name": "Wave Village & Lockers", "park": "VOLCANO_BAY", "landName": "Wave Village", "landmarkNote": "Near Krakatau Aqua Coaster entrance & Kohola Reef", "latitude": 28.4622, "longitude": -81.4712, "hasFamilyRestroom": true, "hasBabyCare": true },
+    { "id": "vb_rainforest", "name": "Rainforest Village", "park": "VOLCANO_BAY", "landName": "Rainforest Village", "landmarkNote": "Near Bambu & TeAwa The Fearless River", "latitude": 28.4614, "longitude": -81.4735, "hasFamilyRestroom": true, "hasBabyCare": false }
+  ]
 }
