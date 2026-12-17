@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "resortId": "universal_orlando",
   "attractions": {
     "battle at the ministry": {
@@ -655,5 +655,22 @@
 
     { "id": "vb_wave_village", "name": "Wave Village & Lockers", "park": "VOLCANO_BAY", "landName": "Wave Village", "landmarkNote": "Near Krakatau Aqua Coaster entrance & Kohola Reef", "latitude": 28.4622, "longitude": -81.4712, "hasFamilyRestroom": true, "hasBabyCare": true },
     { "id": "vb_rainforest", "name": "Rainforest Village", "park": "VOLCANO_BAY", "landName": "Rainforest Village", "landmarkNote": "Near Bambu & TeAwa The Fearless River", "latitude": 28.4614, "longitude": -81.4735, "hasFamilyRestroom": true, "hasBabyCare": false }
+  ],
+  "dining": [
+    { "id": "epic_toadstool_cafe", "name": "Toadstool Cafe", "park": "EPIC_UNIVERSE", "landName": "Super Nintendo World", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Mario Burger, Super Mushroom Soup, Tiramisu", "latitude": 28.4404, "longitude": -81.4511 },
+    { "id": "epic_mead_hall", "name": "Mead Hall", "park": "EPIC_UNIVERSE", "landName": "Isle of Berk", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Viking-sized platters, Yaknog, Gobber's Mead", "latitude": 28.4402, "longitude": -81.4455 },
+    { "id": "epic_das_stakehaus", "name": "Das Stakehaus", "park": "EPIC_UNIVERSE", "landName": "Dark Universe", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Stakes on a stick, Blood Orange Chicken Sandwich", "latitude": 28.4426, "longitude": -81.4501 },
+    { "id": "epic_cafe_sirene", "name": "Café L'air De La Sirène", "park": "EPIC_UNIVERSE", "landName": "Ministry of Magic", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Butterbeer Crêpe, Baguette de Dinde, French pastries", "latitude": 28.4431, "longitude": -81.4469 },
+    { "id": "epic_atlantic", "name": "Atlantic", "park": "EPIC_UNIVERSE", "landName": "Celestial Park", "serviceType": "Table Service", "priceRange": "$$$", "hasMobileOrder": false, "isIndoor": true, "highlights": "Victorian aquarium seafood & steaks overlooking Neptune's Pool", "latitude": 28.4407, "longitude": -81.4482 },
+
+    { "id": "ioa_three_broomsticks", "name": "Three Broomsticks", "park": "ISLANDS_OF_ADVENTURE", "landName": "Hogsmeade", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Great Feast, Fish & Chips, Frozen Butterbeer", "latitude": 28.4727, "longitude": -81.4730 },
+    { "id": "ioa_mythos", "name": "Mythos Restaurant", "park": "ISLANDS_OF_ADVENTURE", "landName": "The Lost Continent", "serviceType": "Table Service", "priceRange": "$$$", "hasMobileOrder": false, "isIndoor": true, "highlights": "Mediterranean, Asian & American cuisine inside a sculpted cavern", "latitude": 28.4723, "longitude": -81.4704 },
+    { "id": "ioa_thunder_falls", "name": "Thunder Falls Terrace", "park": "ISLANDS_OF_ADVENTURE", "landName": "Jurassic Park", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Rotisserie Chicken, Pernil Rice Bowl, views of River Adventure splashdown", "latitude": 28.4698, "longitude": -81.4718 },
+    { "id": "ioa_green_eggs", "name": "Green Eggs and Ham Cafe", "park": "ISLANDS_OF_ADVENTURE", "landName": "Seuss Landing", "serviceType": "Snacks & Drinks", "priceRange": "$", "hasMobileOrder": false, "isIndoor": false, "highlights": "Who Hash, Green Eggs and Ham Tots, Buffalo Chicken Tots", "latitude": 28.4722, "longitude": -81.4694 },
+
+    { "id": "usf_leaky_cauldron", "name": "Leaky Cauldron", "park": "UNIVERSAL_STUDIOS", "landName": "Diagon Alley", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Bangers and Mash, Bangers Breakfast, Butterbeer", "latitude": 28.4793, "longitude": -81.4696 },
+    { "id": "usf_finnegans", "name": "Finnegan's Bar & Grill", "park": "UNIVERSAL_STUDIOS", "landName": "New York", "serviceType": "Table Service", "priceRange": "$$", "hasMobileOrder": false, "isIndoor": true, "highlights": "Irish pub fare, Guinness Stew, live music & full bar", "latitude": 28.4762, "longitude": -81.4690 },
+    { "id": "usf_krusty_burger", "name": "Fast Food Boulevard (Krusty Burger)", "park": "UNIVERSAL_STUDIOS", "landName": "Springfield", "serviceType": "Quick Service", "priceRange": "$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Krusty Burger, Cletus' Chicken & Waffle Sandwich, Flaming Moe", "latitude": 28.4797, "longitude": -81.4673 },
+    { "id": "usf_minion_cafe", "name": "Illumination's Minion Cafe", "park": "UNIVERSAL_STUDIOS", "landName": "Minion Land", "serviceType": "Quick Service", "priceRange": "$$", "hasMobileOrder": true, "isIndoor": true, "highlights": "Otto's Pet Rock, Agnes's Honeymoon Soup, Uncle Dru's Belly Fillin' Pork", "latitude": 28.4754, "longitude": -81.4675 }
   ]
 }
