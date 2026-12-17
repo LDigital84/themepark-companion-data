@@ -9,11 +9,11 @@
       "file": "walt_disney_world.json"
     },
     "disneyland": {
-      "version": 3,
+      "version": 4,
       "file": "disneyland.json"
     },
     "universal_hollywood": {
-      "version": 3,
+      "version": 4,
       "file": "universal_hollywood.json"
     }
   }
